@@ -39,7 +39,11 @@ Student-Management-System/
 ├── subjects.txt                           # Subject records store
 ├── students.txt                           # Student records store
 └── scores.txt                             # Exam scores & marks store
+```
 
-**## Prerequisites**
-  **Operating System:** Windows 10 or later.
-  **IDE / SDK:** Visual Studio 2022 (with .NET desktop development workload installed) or the.NET SDK matching Student Record Management System.csproj
+---
+
+## Prerequisites
+
+- **Operating System:** Windows 10 or later.
+- **IDE / SDK:** [Visual Studio 2022](https://visualstudio.microsoft.com/) (with **.NET desktop development** workload installed) or the .NET SDK matching `Student Record Management System.csproj`
