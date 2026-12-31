@@ -1,0 +1,10 @@
+BCA|3|Bachelor of Computer Applications
+MCA|2|Master of Computer Applications
+B.Tech|4|Bachelor of Technology
+M.Tech|2|Master of Technology
+BBA|3|Bachelor of Business Administration
+MBA|2|Master of Business Administration
+B.Com|3|Bachelor of Commerce
+B.Com Honours (BCH)|3|Bachelor of Commerce (Honours)
+M.Com|2|Master of Commerce
+Others|0|Other Programmes (CA, BHMCT/BHM, B.Sc, B.Pharma, B.Ed)

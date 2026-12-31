@@ -1,0 +1,12 @@
+2414016|2410305001|Aarav|Sharma|BCA|2005-04-12|Male|9812345001|Haldwani, Nainital, Uttarakhand|ProfilePhotos\Profile1.jpg
+2414017|2410305002|Ananya|Joshi|MCA|2003-08-19|Female|9812345002|Almora, Uttarakhand|ProfilePhotos\Profile2.jpg
+2414018|2410305003|Priya|Rawat|B.Tech|2005-11-05|Female|9812345003|Dehradun, Uttarakhand|ProfilePhotos\Profile3.jpg
+2414019|2410305004|Rohan|Bisht|BBA|2006-02-23|Male|9812345004|Nainital, Uttarakhand|ProfilePhotos\Profile4.jpg
+2414020|2410305005|Kabir|Verma|B.Com|2006-06-14|Male|9812345005|Rudrapur, Udham Singh Nagar|ProfilePhotos\Profile5.jpg
+2414021|2410305006|Sneha|Negi|MBA|2003-12-30|Female|9812345006|Rishikesh, Uttarakhand|ProfilePhotos\Profile6.jpg
+2414022|2410305007|Diya|Pant|BCA|2005-09-17|Female|9812345007|Pithoragarh, Uttarakhand|ProfilePhotos\Profile7.jpg
+2414023|2410305008|Aditya|Bhandari|B.Tech|2005-01-28|Male|9812345008|Haridwar, Uttarakhand|ProfilePhotos\Profile8.jpg
+2414024|2410305009|Ishita|Tiwari|B.Com Honours (BCH)|2006-03-09|Female|9812345009|Kashipur, Uttarakhand|ProfilePhotos\Profile9.jpg
+2414025|2410305010|Vivaan|Mehta|M.Com|2004-07-21|Male|9812345010|Roorkee, Uttarakhand|ProfilePhotos\Profile10.jpg
+2414026|2410305011|Siddharth|Chauhan|BCA|2005-10-11|Male|9812345011|Kotdwar, Pauri Garhwal|ProfilePhotos\Profile11.jpg
+2414027|2410305012|Meera|Kulkarni|M.Tech|2003-05-16|Female|9812345012|Mussoorie, Dehradun|ProfilePhotos\Profile12.png

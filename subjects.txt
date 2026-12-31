@@ -1,0 +1,108 @@
+BCAT101|BCA|Fundamental of Computers|Theory|4|BCA Sem-I Core
+BCAT102|BCA|Programming in 'C'|Theory|4|BCA Sem-I Core
+ASHA106|BCA|English Communication|Theory|2|BCA Sem-I Ability Enhancement
+ASHT109|BCA|Applied Mathematics|Theory|4|BCA Sem-I Core
+BCAS103|BCA|Web Technology -I|Theory|3|BCA Sem-I Skill
+BCAP101|BCA|MS Office Lab|Practical|1|BCA Sem-I Lab
+BCAP102|BCA|C Programming Lab|Practical|1|BCA Sem-I Lab
+BCAS104|BCA|Web Technology -I LAB|Practical|1|BCA Sem-I Skill Lab
+BCAT103|BCA|C++|Theory|4|BCA Core Subject
+BCAT104|BCA|Java|Theory|4|BCA Core Subject
+BCAT105|BCA|Python|Theory|4|BCA Core Subject
+BCAT106|BCA|Data Structures & Algorithms|Theory|4|BCA Core Subject
+BCAT107|BCA|DBMS|Theory|4|BCA Core Subject
+BCAT108|BCA|Operating Systems|Theory|3|BCA Core Subject
+BCAT109|BCA|Computer Networks|Theory|3|BCA Core Subject
+BCAT110|BCA|Software Engineering|Theory|3|BCA Core Subject
+MCAT101|MCA|Advanced Java/Python|Theory|4|MCA Core Subject
+MCAT102|MCA|Full-Stack Web Technologies|Theory|4|MCA Core Subject
+MCAT103|MCA|Data Warehousing & Mining|Theory|3|MCA Core Subject
+MCAT104|MCA|AI|Theory|4|MCA Core Subject
+MCAT105|MCA|Cloud Computing|Theory|3|MCA Core Subject
+MCAT106|MCA|Cybersecurity|Theory|3|MCA Core Subject
+MCAT107|MCA|Software Engineering|Theory|3|MCA Core Subject
+BTECHT101|B.Tech|Engineering Mathematics|Theory|4|B.Tech Core Subject
+BTECHT102|B.Tech|Engineering Physics|Theory|4|B.Tech Core Subject
+BTECHT103|B.Tech|Engineering Chemistry|Theory|4|B.Tech Core Subject
+BTECHT104|B.Tech|Programming in C|Theory|4|B.Tech Core Subject
+BTECHT105|B.Tech|Object-Oriented Programming (C++)|Theory|4|B.Tech Core Subject
+BTECHT106|B.Tech|Java Programming|Theory|4|B.Tech Core Subject
+BTECHT107|B.Tech|Python Programming|Theory|4|B.Tech Core Subject
+BTECHT108|B.Tech|Data Structures|Theory|4|B.Tech Core Subject
+BTECHT109|B.Tech|Database Management Systems|Theory|4|B.Tech Core Subject
+BTECHT110|B.Tech|Operating Systems|Theory|3|B.Tech Core Subject
+BTECHT111|B.Tech|Computer Networks|Theory|3|B.Tech Core Subject
+MTECHT101|M.Tech|Advanced Algorithms|Theory|4|M.Tech Core Subject
+MTECHT102|M.Tech|Machine Learning & AI|Theory|4|M.Tech Core Subject
+MTECHT103|M.Tech|Distributed Systems|Theory|3|M.Tech Core Subject
+MTECHT104|M.Tech|Big Data Analytics|Theory|4|M.Tech Core Subject
+MTECHT105|M.Tech|Cloud Computing|Theory|3|M.Tech Core Subject
+MTECHT106|M.Tech|Research Methodology|Theory|3|M.Tech Core Subject
+MTECHP101|M.Tech|Thesis/Dissertation|Practical|4|M.Tech Research Thesis
+BBAT101|BBA|Principles of Management|Theory|3|BBA Core Subject
+BBAT102|BBA|Business Economics|Theory|3|BBA Core Subject
+BBAT103|BBA|Financial Accounting|Theory|4|BBA Core Subject
+BBAT104|BBA|Marketing Management|Theory|3|BBA Core Subject
+BBAT105|BBA|HRM|Theory|3|BBA Core Subject
+BBAT106|BBA|Business Law|Theory|3|BBA Core Subject
+BBAT107|BBA|Organizational Behaviour|Theory|3|BBA Core Subject
+MBAT101|MBA|Managerial Economics|Theory|3|MBA Core Subject
+MBAT102|MBA|Corporate Finance|Theory|4|MBA Core Subject
+MBAT103|MBA|Strategic Management|Theory|4|MBA Core Subject
+MBAT104|MBA|Operations Management|Theory|3|MBA Core Subject
+MBAT105|MBA|Business Analytics|Theory|4|MBA Core Subject
+MBAT106|MBA|Research Methodology|Theory|3|MBA Core Subject
+MBAT107|MBA|Specializations (Finance, Marketing, HR, IT)|Theory|4|MBA Specialization
+BCOMT101|B.Com|Financial Accounting|Theory|4|B.Com Core Subject
+BCOMT102|B.Com|Corporate Law|Theory|3|B.Com Core Subject
+BCOMT103|B.Com|Income Tax Law & Practice|Theory|4|B.Com Core Subject
+BCOMT104|B.Com|Cost Accounting|Theory|4|B.Com Core Subject
+BCOMT105|B.Com|Auditing|Theory|3|B.Com Core Subject
+BCOMT106|B.Com|Business Statistics|Theory|3|B.Com Core Subject
+BCOMT107|B.Com|Micro & Macro Economics|Theory|3|B.Com Core Subject
+BCHT101|B.Com Honours (BCH)|Advanced Financial Accounting|Theory|4|BCH Core Subject
+BCHT102|B.Com Honours (BCH)|Corporate Accounting|Theory|4|BCH Core Subject
+BCHT103|B.Com Honours (BCH)|Income Tax & GST|Theory|4|BCH Core Subject
+BCHT104|B.Com Honours (BCH)|Auditing & Corporate Governance|Theory|3|BCH Core Subject
+BCHT105|B.Com Honours (BCH)|Financial Management|Theory|4|BCH Core Subject
+BCHT106|B.Com Honours (BCH)|Cost & Management Accounting|Theory|4|BCH Core Subject
+BCHT107|B.Com Honours (BCH)|Business Maths & Statistics|Theory|3|BCH Core Subject
+BCHT108|B.Com Honours (BCH)|Economics|Theory|3|BCH Core Subject
+MCOMT101|M.Com|Advanced Financial Accounting|Theory|4|M.Com Core Subject
+MCOMT102|M.Com|Corporate Tax Planning|Theory|4|M.Com Core Subject
+MCOMT103|M.Com|International Business|Theory|3|M.Com Core Subject
+MCOMT104|M.Com|Security Analysis & Portfolio Management|Theory|4|M.Com Core Subject
+MCOMT105|M.Com|Statistical Analysis|Theory|3|M.Com Core Subject
+MCOMT106|M.Com|Business Research|Theory|3|M.Com Core Subject
+CAFT101|Others|CA Foundation - Accounting|Theory|4|CA - Foundation
+CAFT102|Others|CA Foundation - Business Laws|Theory|3|CA - Foundation
+CAFT103|Others|CA Foundation - Quantitative Aptitude|Theory|4|CA - Foundation
+CAFT104|Others|CA Foundation - Business Economics|Theory|3|CA - Foundation
+CAIT101|Others|CA Intermediate - Advanced Accounting|Theory|4|CA - Intermediate
+CAIT102|Others|CA Intermediate - Corporate & Other Laws|Theory|4|CA - Intermediate
+CAIT103|Others|CA Intermediate - Taxation (Direct & GST)|Theory|4|CA - Intermediate
+CAIT104|Others|CA Intermediate - Cost & Management Accounting|Theory|4|CA - Intermediate
+CAIT105|Others|CA Intermediate - Auditing & Ethics|Theory|3|CA - Intermediate
+CAIT106|Others|CA Intermediate - Financial Management|Theory|4|CA - Intermediate
+CAFLT101|Others|CA Final - Financial Reporting|Theory|4|CA - Final
+CAFLT102|Others|CA Final - Advanced Financial Management|Theory|4|CA - Final
+CAFLT103|Others|CA Final - Advanced Auditing|Theory|4|CA - Final
+CAFLT104|Others|CA Final - Direct & Indirect Tax Laws|Theory|4|CA - Final
+BHMT101|Others|BHMCT/BHM - Food Production|Theory|4|BHMCT / BHM (Hotel Management)
+BHMT102|Others|BHMCT/BHM - Food & Beverage Service|Theory|4|BHMCT / BHM (Hotel Management)
+BHMT103|Others|BHMCT/BHM - Front Office Operations|Theory|3|BHMCT / BHM (Hotel Management)
+BHMT104|Others|BHMCT/BHM - Housekeeping Management|Theory|3|BHMCT / BHM (Hotel Management)
+BHMT105|Others|BHMCT/BHM - Hospitality Law|Theory|2|BHMCT / BHM (Hotel Management)
+BHMT106|Others|BHMCT/BHM - Tourism & Event Management|Theory|3|BHMCT / BHM (Hotel Management)
+BSCT101|Others|B.Sc - Core Science Subjects (Physics, Chemistry, Mathematics, Biotechnology, Computer Science, etc.)|Theory|4|B.Sc (Bachelor of Science)
+BSCP101|Others|B.Sc - Lab Practicals|Practical|2|B.Sc (Bachelor of Science)
+BSCT102|Others|B.Sc - Statistics/Research Basics|Theory|3|B.Sc (Bachelor of Science)
+BPHAT101|Others|B.Pharma - Pharmaceutics|Theory|4|B.Pharma / Pharmacy
+BPHAT102|Others|B.Pharma - Pharmacology|Theory|4|B.Pharma / Pharmacy
+BPHAT103|Others|B.Pharma - Pharmaceutical Chemistry|Theory|4|B.Pharma / Pharmacy
+BPHAT104|Others|B.Pharma - Pharmacognosy|Theory|3|B.Pharma / Pharmacy
+BPHAT105|Others|B.Pharma - Jurisprudence|Theory|3|B.Pharma / Pharmacy
+BEDT101|Others|B.Ed - Child Development & Pedagogy|Theory|4|B.Ed / Education
+BEDT102|Others|B.Ed - Educational Psychology|Theory|4|B.Ed / Education
+BEDT103|Others|B.Ed - Teaching Methodology|Theory|3|B.Ed / Education
+BEDP101|Others|B.Ed - School Internship|Practical|4|B.Ed / Education
